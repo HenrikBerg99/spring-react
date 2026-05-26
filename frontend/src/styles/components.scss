@@ -1,0 +1,57 @@
+@use "variables";
+
+// ======================================
+//                Navbar
+// ======================================
+
+header {
+    width: 100%;
+    height: 75px;
+    background-color: variables.$primary;
+
+    nav.main_top_nav {
+        display: flex;
+        align-items: center;
+        height: 100%;
+        gap: 5rem;
+        
+        .logo {
+            width: 100px;
+
+            img {
+                width: 100%;
+            }
+        }
+
+        .links {
+            display: flex;
+            height: 100%;
+            width: 100%;
+            align-items: center;
+            gap: 2rem;
+
+            a {
+                color: variables.$bg;
+                text-decoration: none;
+                font-size: 14px;
+
+                &:hover {
+                    opacity: 0.8;
+                }
+
+            }
+            
+        }
+    }
+
+}
+
+// ======================================
+//                Footer
+// ======================================
+
+footer {
+    width: 100%;
+    height: 200px;
+    background-color: variables.$primary;
+}

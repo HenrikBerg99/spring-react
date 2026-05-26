@@ -1,0 +1,38 @@
+@use "variables";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: variables.$bg;
+}
+
+
+
+// ======================================
+//                Wrappers
+// ======================================
+
+#main_wrapper {
+    width: 70%;
+    height: 100%;
+    display: block;
+    margin: 0px auto;
+}
+
+#header_wrapper {
+    width: 70%;
+    height: 100%;
+    display: block;
+    margin: 0px auto;
+}
+
+#footer_wrapper {
+    width: 70%;
+    height: 100%;
+    display: block;
+    margin: 0px auto;
+}
